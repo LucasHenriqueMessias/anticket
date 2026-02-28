@@ -1,7 +1,8 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
-  /* config options here */
-};
+  // Produce a static export suitable for Firebase Hosting
+  output: 'export',
+}
 
-export default nextConfig;
+export default nextConfig
